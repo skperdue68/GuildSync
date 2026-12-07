@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "discord.js": "^14.26.4",
+    "discord.js": "^14.28.1",
     "dotenv": "^16.6.1",
     "socket.io-client": "^4.8.3"
   },
